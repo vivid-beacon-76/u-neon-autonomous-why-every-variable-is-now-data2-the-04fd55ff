@@ -20,6 +20,7 @@ def run():
     _os.makedirs("/output", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write(build())
+    assert open(OUT, encoding="utf-8").read() == TEXT
 
 
 run()
